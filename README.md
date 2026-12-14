@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Ricardo%20Peres&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenheiro%20de%20Software%20%7C%20Java%20%26%20Spring%20Boot&descAlignY=58&descAlign=50" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Ricardo%20Peres&fontSize=50&fontColor=ffffff&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Java+25+%7C+Spring+Boot;Arquitetura+de+software+e+APIs+robustas;PostgreSQL+%26+Oracle" alt="Typing SVG" />
 
