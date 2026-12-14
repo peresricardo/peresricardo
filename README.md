@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Ricardo Peres - Backend Engineer" />
+<img src="./banner.svg" width="100%" alt="Ricardo Peres - Backend Engineer" />
 
 <a href="https://github.com/peresricardo">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=640&lines=Java+25+%7C+Spring+Boot;PostgreSQL+%26+Oracle;Arquitetura+de+Software+Backend;Construindo+sistemas+robustos+e+escal%C3%A1veis" alt="Typing SVG" />
