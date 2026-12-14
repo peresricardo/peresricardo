@@ -14,7 +14,6 @@
 </a>
 <img src="https://img.shields.io/badge/Java-25-00F5FF?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0d1117" alt="Java 25" />
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white&labelColor=0d1117" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/Aberto_a-oportunidades-7B2FF7?style=for-the-badge&labelColor=0d1117" alt="Aberto a oportunidades" />
 
 </div>
 
@@ -39,7 +38,7 @@ public class RicardoPeres {
 | 🎓 | Curso | Instituição |
 |----|-------|-------------|
 | ⚡ | Pós-graduação em Arquitetura e Desenvolvimento Java | FIAP |
-| ⚡ | Pós-graduação em Engenharia de Software | — |
+| ⚡ | Pós-graduação em Engenharia de Software | Estácio Sá |
 
 ## `> stack`
 
